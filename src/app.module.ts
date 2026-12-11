@@ -4,9 +4,11 @@ import { AppService } from './app.service.js';
 import { ConfigModule } from '@nestjs/config';
 import { TownsModule } from './towns/towns.module.js';
 import { PrismaModule } from './prisma/prisma.module.js';
+import { PoitypesModule } from './poitypes/poitypes.module.js';
+import { PoisModule } from './pois/pois.module.js';
 
 @Module({
-  imports: [ConfigModule.forRoot({ isGlobal: true }), TownsModule],
+  imports: [ConfigModule.forRoot({ isGlobal: true }), TownsModule, PoitypesModule, PoisModule],
   controllers: [AppController],
   providers: [AppService],
 })
